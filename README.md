@@ -1,15 +1,28 @@
-# BuzzTalk - An Social Media App to Grow Your Network
+# BuzzTalk
 
-## App Features : 
+Android social media app with profiles, connections, a post feed, hashtags, notifications, and real-time chat. Companion backend: [BuzzTalk-Backend](https://github.com/jemish-169/BuzzTalk-Backend).
 
-- **User Authentication** -  Different types of user like University, Companies , Students , etc, can login and register on the platform.
-- **Send and Accept Requests** - You can follow or send a connection request to anyone
-- **Real Time Chat and Video** -  Chat and Video Call with your connections in real time
-- **User feed** - Like , Comment and Share other posts. Your interactions Will Be shown to your connections. 
-- **Tag Your Friends** - You can Tag your connections or anyone on the platform
-- **Push Notifications** - You will be notified on a new message or if someone tags you in a post .
+## Features
 
-## Screenshots  
+- Account login and registration for users, universities, and companies.
+- Follow users or send and accept connection requests.
+- Like, comment on, share, tag, and filter posts; browse posts by hashtag.
+- Real-time chat and video calling with connections.
+- Push notifications for new messages and tags.
+
+## Tech stack
+
+- Kotlin, Android Views (XML), ViewBinding, Material Components, ConstraintLayout
+- Navigation Component (Safe Args), Hilt, Firebase Cloud Messaging
+- Retrofit / backend REST API (`BuzzTalk-Backend`)
+
+## Setup
+
+- Android 5.0 (`minSdk 21`) or newer; `compileSdk` / `targetSdk` 32.
+- Supply a development Firebase project (`google-services.json`) and point the API client at a running `BuzzTalk-Backend` instance.
+- Open the repository in Android Studio and run the `app` module.
+
+## Screenshots
 
 <table>
   <tr>
